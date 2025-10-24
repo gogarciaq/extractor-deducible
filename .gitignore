@@ -1,0 +1,21 @@
+# Java/Maven
+/target/
+
+# VSCode
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Otros archivos de entorno
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Sistema operativo
+*.swp
+
+# Otros
+*.class
